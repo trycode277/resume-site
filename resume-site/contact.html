@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Dayananda K S</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <p class="brand">Dayananda K S</p>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h1>Contact</h1>
+        <p>
+          Email:
+          <a href="mailto:dayanandks990@gmail.com">dayanandks990@gmail.com</a>
+        </p>
+        <p>Location: Honnali</p>
+        <p>
+          <a href="https://github.com/trycode277" target="_blank" rel="noopener"
+            >My GitHub</a
+          >
+        </p>
+      </section>
+
+      <section>
+        <h2>Send a Message</h2>
+        <form id="contactForm">
+          <input
+            type="hidden"
+            name="_subject"
+            value="New Contact Message - Dayananda Portfolio"
+          />
+
+          <input type="hidden" name="_template" value="table" />
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required minlength="3" />
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+          <label for="phone">Phone (10 digits)</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            required
+            pattern="[0-9]{10}"
+          />
+          <label for="date">Preferred reply date</label>
+          <input type="date" id="date" name="date" required />
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required>
+            <option value="">Select</option>
+            <option>Project</option>
+            <option>Internship</option>
+            <option>Other</option>
+          </select>
+          <fieldset>
+            <legend>Reply by</legend>
+            <label
+              ><input type="radio" name="reply" value="email" required />
+              Email</label
+            >
+            <label
+              ><input type="radio" name="reply" value="phone" /> Phone</label
+            >
+          </fieldset>
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            required
+            minlength="10"
+          ></textarea>
+          <button type="submit">Send Message</button>
+          <p id="result" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>5th Semester Student, Computer Science and Engineering</p>
+      <p>
+        <a href="mailto:dayanandks990@gmail.com">Email</a> |
+        <a href="https://github.com/trycode277" target="_blank" rel="noopener">GitHub</a>
+      </p>
+      <p><small>&copy; 2026 Dayananda K S. All rights reserved.</small></p>
+      <button type="button" id="themeBtn">Dark mode</button>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
